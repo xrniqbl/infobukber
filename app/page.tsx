@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react';
 import { supabase } from '@/lib/supabase';
 import Sidebar from '@/components/sidebar';
 import Navbar from '@/components/navbar';
-import Footer from '@/components/footer';
+import Footer from '@/components/Footer';
 import VenueCard from '@/components/venuecard';
 import { Filter, Grid, List, SlidersHorizontal } from 'lucide-react';
 
